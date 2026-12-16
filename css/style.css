@@ -1,0 +1,137 @@
+*{
+    box-sizing: border-box;
+}
+
+.page{
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 40px;
+    padding-right: 40px;
+    margin-top: 20px;
+}
+.header{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.card1{
+    margin-bottom: 50px;
+}
+.body{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+@media(max-width:767px){
+    .body{
+        display: block;
+        text-align: center;
+    }
+}
+@media(max-width:992px){
+    .body{
+        display: block;
+        text-align: center;
+    }
+    .time{
+        display: flex;
+        justify-content: center;
+    }
+}
+.body .card1 .city{
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.body .card1 .time{
+    color: #666;
+    font-size: 15px;
+    font-weight: bold;
+}
+.temperature{
+    font-size: 200px;
+    font-weight: bold;
+    position: relative;
+}
+
+.footer{
+    font-size: 15px;
+    font-weight: bold;
+}
+.temperature .icon{
+    margin-left: 20px;
+}
+.icon{
+    font-size: 100px;
+    position: absolute;
+    top: 0;
+    color: #666;
+}
+
+@media(max-width:767px){
+    .icon{
+        font-size: 50px;
+    }
+    .temperature{
+        font-size: 100px;
+    }
+}
+@media(max-width:992px){
+    .icon{
+        font-size: 50px;
+    }
+    .temperature{
+        font-size: 100px;
+    }
+}
+.card2{
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+}
+@media(max-width:767px){
+    .card2{
+        flex-direction: column;
+        align-items: center;
+        position: relative;
+        left: 20px;
+    }
+}
+.card2 .card{
+    display: flex;
+    flex-direction: column;
+    margin-right: 50px;
+    align-items: center;
+    width: 100px;
+    background-color:white;
+    padding: 20px 80px;
+    box-shadow: 9px 10px 22px 11px whitesmoke;
+    margin-bottom: 10px;
+}
+.card2 .card i{
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+.card2 .card .span{
+    margin-top: 10px;
+    font-size: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.card2 .perasent{
+    font-size:30px;
+    margin-top: 30px;
+    font-weight: bold;
+}
+.fa-sun{
+    color: yellow;
+}
+.time{
+    display: flex;
+    align-items: center;
+}
